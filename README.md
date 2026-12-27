@@ -13,3 +13,7 @@
 [𔔀͡ ⓓiscord ](https://discord.com/users/1450662819199455326) ୨୧ other websites wip!~
 <br clear="left"/>
 
+<p align="center">
+<img width="1280" height="304" alt="image" src="https://github.com/user-attachments/assets/c6580324-5eaf-48df-945c-0d2b646de4f2" />
+  </p>
+
