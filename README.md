@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img width="1280" height="304" alt="image" src="https://github.com/user-attachments/assets/872ecc11-3062-4165-abc3-619f257c266a" />
+  </p>
 
-<!--
-**amidaIa/amidaIa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<img align="left" width="200" src="https://github.com/user-attachments/assets/5f1d0058-5a48-412d-acd9-2871ba73dfe0" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ᨳ。𓏼ㅤ odett𝕖゜ㅤ ⑅𓐇ㅤ   `cam's wifey` ㅤ  ྀིᧆ ㅤ ♡
+あꜝㅤ ⏖ㅤ 17,,ㅤ  ͜𓈒 ฅ ㅤ› ⩊ ‹ ㅤㅤᵈⁿⁱㅤㅤ𝓽.r.a.s.h ♡𓏼
+
+♡ໃ゛ㅤ ͜𓏼 ̣̣˚  ⠀⠀⠀eve𝗿ything 𝓭isney, ᑲallet, v̲i̲deogames, 𝓹hm, 𝕞or𝕖!
+
+[𔔀͡ ⓓiscord ](https://discord.com/users/1450662819199455326) ୨୧ other websites wip!~
+<br clear="left"/>
+
